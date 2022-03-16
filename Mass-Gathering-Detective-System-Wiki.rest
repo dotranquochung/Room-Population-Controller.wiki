@@ -22,17 +22,15 @@ Our initial thought is to use two ultrasonic/IR sensors, one is outside the room
 Calculating Size of a Room
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Ultrasonic might not be able to detect distances over 8 meters. 
-Suggestion:
-https://learn.sparkfun.com/tutorials/tfmini---micro-lidar-module-hookup-guide/all 
 We can use two modules or we can rotate just one to measure the size of a room.
 
 The occupancy load is calculated by dividing the area of a room by its prescribed unit of area per person. We could define the unit of area per person by following an appropriate social distancing.
 
 Sharing Data through Multiple Subsystems
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Choice 1: Multiple Arduinos/RPIs communicate with each other using nRF. We can use various types of communication modules like Bluetooth module, nRF24L01, etc. For our problem we can effectively use nRF. And we can set which one is parent and which all are children. A single unit can receive from 6 other modules and vice versa.
+Choice 1: Multiple Arduinos/RPIs communicate with each other using nRF. We can use various types of communication modules like Bluetooth module, nRF24L01, etc. For our problem, we can effectively use nRF. And we can set which one is the parent and which all are children. A single unit can receive from 6 other modules and vice versa.
 
-With the following two choices, we can possibly build Web App to monitor data.
+With the following two choices, we can possibly build a Web App to monitor data.
 
 Choice 2: ESP8266 WiFi module 
 
@@ -43,5 +41,7 @@ Cost
 ---------------------------------
 The cost of building this system is awaiting to be calculated.
 
-* Sharp GP2Y0A21YK0F GP2Y0A21 80 cm Infrared Proximity Sensor x 2: $18
+* Sharp GP2Y0A21YK0F GP2Y0A21 80 cm Infrared Proximity Sensor x 2: $18 (two used for calculating the number of people in a room)
+* Infrared Laser Distance Sensor (50m / 80m) x 1: $70 https://www.dfrobot.com/product-2108.html
+* Servo motor x 1 (We should already have more than 1)
 * 
