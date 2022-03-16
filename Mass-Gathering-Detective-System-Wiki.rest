@@ -16,17 +16,17 @@ The system consists of several important features to function correctly. The sys
 
 Counting People in a Room
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Our initial thought is to use two ultrasonic/IR sensors, one is outside the room, and another is inside the room. If the one outside the room finds the person first, then the person is entering the room. Otherwise, the person is exiting the room.
+Our initial thought is to use two ultrasonic/IR sensors, one is outside the room, and another is inside the room. If the one outside the room finds the person first, then the person is entering the room. Otherwise, the person is exiting the room. This is probably the easiest part. We will firstly tackle this system.
 
 
 Calculating Size of a Room
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Ultrasonic might not be able to detect distances over 8 meters. 
-We can use two modules or we can rotate just one to measure the size of a room.
+We can use two laser sensors or we can rotate just one to measure the size of a room.
 
-If we are going to use rotation, we should think about how to mount the sensor to the servo motor so that they can rotate together.
+If we are going to use rotation, we should think about how to mount the sensor to the servo motor so that they can rotate together. It is very likely we will take this approach because the laser sensor is expensive.
 
-The occupancy load is calculated by dividing the area of a room by its prescribed unit of area per person. We could define the unit of area per person by following an appropriate social distancing.
+The occupancy load is calculated by dividing the area of a room by its prescribed unit of area per person. We could define the unit of area per person by following an appropriate social distancing. We hope this unit of area can be changed remotely through Bluetooth by sending from phones if we have time.
 
 Sharing Data through Multiple Subsystems
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -36,7 +36,7 @@ With the following two choices, we can possibly build a Web App to monitor data 
 
 Choice 2: ESP8266 WiFi module 
 
-Choice 3: BLE Bluetooth module
+Choice 3: Bluno Bee BLE Bluetooth module (We will take this approach, it looks like this module has a larger range)
 
 
 Cost
