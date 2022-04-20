@@ -47,16 +47,31 @@ Cost
 ---------------------------------
 The cost of building this system is waiting to be calculated.
 
-* Arudino Uno Rev3 x 2
+* Arduino Uno Rev3 x 2
+.. image:: https://user-images.githubusercontent.com/49627097/164304644-23d2083f-320e-40b3-a21d-a33689346269.png
+
 * Sharp GP2Y0A21YK0F GP2Y0A21 80 cm Infrared Proximity Sensor x 2: $18 (two used for calculating the number of people in a room)
 * Infrared Laser Distance Sensor (50m / 80m) x 1: $70 https://www.dfrobot.com/product-2108.html
+![irsensor-removebg-preview](https://user-images.githubusercontent.com/49627097/164305643-086fa5e8-23d0-4061-9c63-4a6e3b0becf2.png)
+
 * Servo motor x 1 (We should already have more than 1)
+.. image:: https://user-images.githubusercontent.com/49627097/164306819-92269ce9-d78f-42f6-b478-8baf12f9ebf8.png
+
+
 * Bluno Bee - Turn Arduino to a Bluetooth 4.0 (BLE) Ready Board x 2: $20 https://www.dfrobot.com/product-1073.html
+.. image:: https://user-images.githubusercontent.com/49627097/164308721-75185f47-e391-4fec-a84c-9d5f3b85da1a.jpg
+
+
 * Gravity: IO Expansion Shield for Arduino V7.1 x 2: $20 https://www.dfrobot.com/product-1009.html
+.. image:: https://user-images.githubusercontent.com/49627097/164308274-5398b236-aff7-42ad-905e-b2f7830e683a.jpg
+
 * Battery Holder 4xAA Barrel Connector for Arduino x 2: $10
 * AA Battery(16): $14
 * Piezo Buzzer x 2: $9
+.. image:: https://user-images.githubusercontent.com/49627097/164306158-79896cbf-09d6-48b1-9da6-1d660bf76c31.png
+
 * Jumper Wires
+.. image:: https://user-images.githubusercontent.com/49627097/164306114-581aaf47-cdf7-462b-9973-6d57cd752de1.png
 
 Schedule
 ---------------------------------
