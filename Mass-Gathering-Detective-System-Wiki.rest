@@ -54,9 +54,8 @@ The cost of building this system is waiting to be calculated.
 * HC-SR04 Ultrasonic Sensor x 2: $7 (an alternative sensor for calculating the number of people in a room)
 .. image:: https://user-images.githubusercontent.com/49627097/164748483-f57d8a09-bea0-42bc-b47f-67e7228d708b.png
 
-
 * Infrared Laser Distance Sensor (50m / 80m) x 1: $70 https://www.dfrobot.com/product-2108.html
-.. image:: https://user-images.githubusercontent.com/49627097/164305643-086fa5e8-23d0-4061-9c63-4a6e3b0becf2.png
+.. image:: https://user-images.githubusercontent.com/49627097/164748717-592919fc-c974-4cf8-b2da-a3e831aa9a94.png
 
 * Servo motor x 1 (We should already have more than 1)
 .. image:: https://user-images.githubusercontent.com/49627097/164306819-92269ce9-d78f-42f6-b478-8baf12f9ebf8.png
@@ -70,7 +69,11 @@ The cost of building this system is waiting to be calculated.
 .. image:: https://user-images.githubusercontent.com/49627097/164308274-5398b236-aff7-42ad-905e-b2f7830e683a.jpg
 
 * Battery Holder 4xAA Barrel Connector for Arduino x 2: $10
+.. image:: https://user-images.githubusercontent.com/49627097/164749468-e1a9e573-f251-4991-9665-65ae53406f5a.png
+
 * AA Battery(16): $14
+.. image:: https://user-images.githubusercontent.com/49627097/164749477-d36308c4-5b33-4ac9-8ef4-8fc3231e885a.png
+
 * Piezo Buzzer x 2: $9
 .. image:: https://user-images.githubusercontent.com/49627097/164306158-79896cbf-09d6-48b1-9da6-1d660bf76c31.png
 
@@ -83,3 +86,9 @@ Schedule
 .. image:: https://github.com/dotranquochung/Room-Population-Controller/blob/main/plan.png
 
 **Note:** The schedule is not accurate and subject to change. It depends on if we could successfully deliver the first and second task. The third and the fourth task become hard and we assume we will start early. And we will split work, and this is not shown in the schedule.
+
+Demo
+---------------------------------
+
+Thoughts/Challenges
+---------------------------------
