@@ -51,8 +51,12 @@ The cost of building this system is waiting to be calculated.
 .. image:: https://user-images.githubusercontent.com/49627097/164304644-23d2083f-320e-40b3-a21d-a33689346269.png
 
 * Sharp GP2Y0A21YK0F GP2Y0A21 80 cm Infrared Proximity Sensor x 2: $18 (two used for calculating the number of people in a room)
+* HC-SR04 Ultrasonic Sensor x 2: $7 (an alternative sensor for calculating the number of people in a room)
+.. image:: https://user-images.githubusercontent.com/49627097/164748483-f57d8a09-bea0-42bc-b47f-67e7228d708b.png
+
+
 * Infrared Laser Distance Sensor (50m / 80m) x 1: $70 https://www.dfrobot.com/product-2108.html
-![irsensor-removebg-preview](https://user-images.githubusercontent.com/49627097/164305643-086fa5e8-23d0-4061-9c63-4a6e3b0becf2.png)
+.. image:: https://user-images.githubusercontent.com/49627097/164305643-086fa5e8-23d0-4061-9c63-4a6e3b0becf2.png
 
 * Servo motor x 1 (We should already have more than 1)
 .. image:: https://user-images.githubusercontent.com/49627097/164306819-92269ce9-d78f-42f6-b478-8baf12f9ebf8.png
