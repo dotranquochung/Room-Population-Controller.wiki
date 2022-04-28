@@ -92,3 +92,7 @@ Demo
 
 Thoughts/Challenges
 ---------------------------------
+- The most challenging situation we have is working on the Android App. First of all, we found the Android code provided on Github. We tried many ways to make it work.
+Attempt 1: Import the Android project into Android Studio
+Attempt 2: Import the Android project into Eclipse
+Attempt 3: Redo the Android project with Android Studio
