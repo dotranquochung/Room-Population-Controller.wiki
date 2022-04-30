@@ -92,7 +92,13 @@ Demo
 
 Thoughts/Challenges
 ---------------------------------
-- The most challenging situation we have is working on the Android App. First of all, we found the Android code provided on Github. We tried many ways to make it work.
-Attempt 1: Import the Android project into Android Studio
-Attempt 2: Import the Android project into Eclipse
-Attempt 3: Redo the Android project with Android Studio
+The most challenging situation we have is working on the Android App. First of all, we found the Android code provided on Github. We tried many ways to make it work.
+
+- Attempt 1: Import the Android project into Android Studio
+We had problems with the Gradle Scripts and the version of the Gradle. Since the file created by the developed team of the chip is considered a long time ago, the version of the Gradle is no longer compatible with current Android Studio.
+
+- Attempt 2: Import the Android project into Eclipse
+We had problems with downloading SPK packages/ managing SPK packages. It took a large amount of time for downloading but the errors kept coming although we believe we have solved the errors.
+
+- Attempt 3: Redo the Android project with Android Studio
+Lastly, we have to create a new Android project and try to remake the original project developed by the DFRobot team. 
