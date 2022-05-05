@@ -108,6 +108,7 @@ Design
 
 Demo
 ---------------------------------
+- Demo how the system works: https://youtu.be/T28fpxAF_44
 
 Thoughts/Challenges
 ---------------------------------
