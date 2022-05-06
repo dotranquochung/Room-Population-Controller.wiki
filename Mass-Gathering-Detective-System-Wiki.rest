@@ -89,7 +89,7 @@ Schedule
 
 Circuit/Wiring Diagram
 ---------------------------------
-
+.. image:: https://user-images.githubusercontent.com/98708375/167048748-8d324f42-c839-445f-9121-78314edb5263.png
 
 
 Design
