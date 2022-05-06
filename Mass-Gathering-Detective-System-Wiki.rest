@@ -26,12 +26,14 @@ Calculating the Size of a Room
 Ultrasonic might not be able to detect distances over 8 meters. 
 The idea is to place the system in the corner of a room, and it can measure the width and length of a room and then calculate the size of the room. We can use two laser sensors or we can rotate just one to measure the size of a room.
 
-If we are going to use rotation, we should think about how to mount the sensor to the servo motor so that they can rotate together. It is very likely we will take this approach because the laser sensor is expensive. We should consider how we mount the sensor onto the servo motor.
+If we are going to use rotation, we should think about how to mount the sensor to the servo motor so that they can rotate together. We finally take this approach because the laser sensor is expensive. We should consider how we mount the sensor onto the servo motor.
 
-The occupancy load is calculated by dividing the area of a room by its prescribed unit of area per person. We could define the unit of area per person by following an appropriate social distancing. We hope this unit of area can be changed remotely through Bluetooth by sending from phones if we have time.
+The occupancy load is calculated by dividing the area of a room by its prescribed unit of area per person. We could define the unit of area per person by following an appropriate social distancing. This unit of area can be changed remotely through Bluetooth by sending from our android app.
 
 Sharing Data through Multiple Subsystems
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+For communication among several systems, there are a few ways to do it. It can be done through radio frequency module, WiFi module, or Bluetooth module.
+
 Choice 1: Multiple Arduinos/RPIs communicate with each other using nRF. We can use various types of communication modules like Bluetooth module, nRF24L01, etc. For our problem, we can effectively use nRF. And we can set which one is the parent and which all are children. A single unit can receive from 6 other modules and vice versa.
 
 With the following two choices, we can possibly build a Web App to monitor data if we have time.
@@ -40,12 +42,11 @@ Choice 2: ESP8266 WiFi module
 
 Choice 3: Bluno Bee BLE Bluetooth module (We will take this approach, it looks like this module has a larger range). With this approach, the two main systems could communicate with each other. We also hope we can use our phones to send data to the room size measure system to change the setting(such as unit of area). Imagine in a low risk area, we could decrease unit of area to increase the occupancy load so that we could have more people in a room. 
 
-Additionally, another reason that we chose Bluno Bee BLE Bluetooth module is it is convenient for us to use the android app to interact with our system.
+Additionally, another reason that we chose Bluno Bee BLE Bluetooth module is it is convenient for us to use the android app to interact with our system. With control through our phones, the system will be more flexible and practical for most use cases in real life.
 
 
 Cost
 ---------------------------------
-The cost of building this system is waiting to be calculated.
 
 * Arduino Uno Rev3 x 2
 .. image:: https://user-images.githubusercontent.com/49627097/164304644-23d2083f-320e-40b3-a21d-a33689346269.png
