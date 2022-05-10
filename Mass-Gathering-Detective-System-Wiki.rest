@@ -91,9 +91,11 @@ Circuit/Wiring Diagram
 ---------------------------------
 
 Room Measurement
+
 .. image:: https://user-images.githubusercontent.com/98708375/167048748-8d324f42-c839-445f-9121-78314edb5263.png
 
 People Counter
+
 .. image:: https://user-images.githubusercontent.com/98708375/167000703-3edbf8be-f9ea-4f9d-a6e0-232cabd388b4.png
 
 
@@ -101,13 +103,11 @@ Design
 ---------------------------------
 
 **Room Measurement**
-
 .. image:: https://user-images.githubusercontent.com/49627097/166264268-f2c5fcaa-1171-42fd-8fe0-d44ac62186d8.jpg
 
 .. image:: https://user-images.githubusercontent.com/49627097/166264277-03015df5-bf4c-465b-b956-845befe8ef38.jpg
 
 **People counter**
-
 .. image:: https://user-images.githubusercontent.com/49627097/166264289-4e6eb0f3-bfa5-4c3d-b21a-0b23b3a8c546.jpg
 
 
