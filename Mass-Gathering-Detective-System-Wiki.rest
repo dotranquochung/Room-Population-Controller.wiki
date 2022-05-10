@@ -90,11 +90,11 @@ Schedule
 Circuit/Wiring Diagram
 ---------------------------------
 
-Room Measurement
+**Room Measurement**
 
 .. image:: https://user-images.githubusercontent.com/98708375/167048748-8d324f42-c839-445f-9121-78314edb5263.png
 
-People Counter
+**People Counter**
 
 .. image:: https://user-images.githubusercontent.com/98708375/167000703-3edbf8be-f9ea-4f9d-a6e0-232cabd388b4.png
 
@@ -102,21 +102,38 @@ People Counter
 Design
 ---------------------------------
 
-**Room Measurement**
+Room Measurement
+~~~~~~~~~~~~~~~~~~~
+
 .. image:: https://user-images.githubusercontent.com/49627097/166264268-f2c5fcaa-1171-42fd-8fe0-d44ac62186d8.jpg
 
 .. image:: https://user-images.githubusercontent.com/49627097/166264277-03015df5-bf4c-465b-b956-845befe8ef38.jpg
 
-**People counter**
+People Counter
+~~~~~~~~~~~~~~~
+
 .. image:: https://user-images.githubusercontent.com/49627097/166264289-4e6eb0f3-bfa5-4c3d-b21a-0b23b3a8c546.jpg
 
 
 Implementation
 ---------------------------------
 
+Room Measurement
+~~~~~~~~~~~~~~~~~~~
+The room measurer uses an infrared laser distance sensor. It is a cost-effective infrared laser range sensor, featuring high accuracy, long-range detection, visible infrared laser, and a small field of view. Indoor 0.05~80m, outdoor 0.05~50m. We used this with a servo motor to measure the size of a room. With such a laser distance sensor that has such a long range, the system can be adapted to any square room. However, the laser distance sensor's accuracy might be affected by room temperature or ambient light. Those special environmental conditions have not been tested for this project.
+
+People Counter
+~~~~~~~~~~~~~~~
+The people counter uses two ultrasonic sensors to sense whether a person is entering a room or exiting a room. In this way, the system knows how many people are present in a room. It is specifically designed for the lab room, but it can be modified to be more adaptive. The ultrasonic sensors' thresholds are manually set for the lab room. so theoretically the system can take in values from the central hub which is our phone to change the threshold setting. The people counter also takes in the room size from our phone once the room size has been measured. Then the limit of people can be calculated on the system if the user manually sets the capacity per person. Finally, if the number of people in the room goes over the limit, the buzzer will start a high-pitched sound. Normally, Buzzer works, too. There are different short, slight sounds when people enter and leave a room.
+
+Android App
+~~~~~~~~~~~~
+The Android app serves as the central hub of this system. It has a scan button to scan all devices around that have Bluetooth on. It helps us connect to our subsystems. Only one subsystem can be connected at a time. The Send Data button is used to send data to our subsystems(all subsystems are configured as child nodes which means the two subsystems cannot communicate with each other). The Android app also has a text field for inputting the message or data that we want to pass to our subsystems. The message could be the query message which asks for the updated status of a subsystem or a data message which sets up a subsystem(setting limit). The Received data area will display the messages that come from two subsystems. This Android app works as a central hub that allows users to control and monitor the entire system.
 
 Demo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The youtube video is recorded on the demo day on Thursday, May 5.
+
 - Demo how the system works: https://youtu.be/T28fpxAF_44
 
 
@@ -133,3 +150,8 @@ We had problems with downloading SPK packages/ managing SPK packages. It took a 
 
 - Attempt 3: Redo the Android project with Android Studio
 Lastly, we have to create a new Android project and try to remake the original project developed by the DFRobot team. 
+
+The people counter is also somehow time consuming. We spent a lot of time trying to get workable threshold values for the lab room.
+
+Reference
+-----------
