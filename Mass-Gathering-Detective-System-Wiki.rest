@@ -161,3 +161,8 @@ The people counter is also somehow time-consuming. We spent a lot of time trying
 
 Reference
 -----------
+Laser Distance Sensor: https://www.dfrobot.com/product-2108.html
+
+Gravity: IO Expansion Shield for Arduino V7.1: https://www.dfrobot.com/product-1009.html
+
+Bluno Bee - Turn Arduino to a Bluetooth 4.0 (BLE) Ready Board: https://www.dfrobot.com/product-1073.html
